@@ -1,7 +1,7 @@
 ### Oh Hello
 I didn't see you there.  My name is Mike.   
-- 🔭 I’m currently working on a delay VST.
-- 🌱 I’m currently learning the JUCE framework for writing audio plugins in C++.
+- 🔭 Coding-wise, my interests are GIS and audio apps.
+- 🌱 I'm always learning something.
 - 👯 I’m interested in music, math, mountains, and metal.  And movies.  Horror movies.
 
 <!--
